@@ -4,6 +4,7 @@ Ever wanted to play pvp in Cube World another way than just simple pvp? Ever wan
 In this case, you're right here!
 
 ## Some impressions
+(Coming soon)
 
 ## How to start
 1. Download and install [cuwo](http://cuwo.org/#about) (Windows binaries will work fine)
@@ -14,3 +15,4 @@ In this case, you're right here!
 6. Run cuwo and set up a map (see next paragraph)
 
 ## Setting up a map
+(Coming soon)
