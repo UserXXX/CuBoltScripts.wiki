@@ -24,8 +24,8 @@ In this case, you're right here!
 4. Use "/setflagpoler" (red flagpole) and "/setflagpoleb" (blue flagpole) to set the flagpole's position to your current position. These commands can be executed at any time if no game is running, but it may take a few seconds, until the "old" flag pole disappears.
 
 ## Starting a match
-To start a match use the "/startgame" command (it can be executed by any user), it's optional parameters are:
-/startgame <pick mode> <number of flags to capture>
+To start a match use the "/startgame" command (it can be executed by any user), it's optional parameters are:<br>
+/startgame {pick mode} {number of flags to capture}<br>
 Pick mode:
 - Either "autobalance" (default) or "choose"
 - autobalance will automatically create two balanced teams based on the level each player has
