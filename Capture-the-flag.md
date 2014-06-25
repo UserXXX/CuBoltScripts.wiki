@@ -1,9 +1,12 @@
-# Capture the flag
-
 Ever wanted to play pvp in Cube World another way than just simple pvp? Ever wanted to have a little more strategy?
 In this case, you're right here!
 
 ## Some impressions
+
+### Screenshots
+(Coming soon)
+
+### Video
 (Coming soon)
 
 ## How to start
@@ -15,4 +18,16 @@ In this case, you're right here!
 6. Run cuwo and set up a map (see next paragraph)
 
 ## Setting up a map
-(Coming soon)
+1. Join the cuwo server
+2. Find a cool location for your map
+3. Log in as administrator using "/login <password>" (by default the password is "PASSWORDREPLACEME", you can edit in in cuwo's base.py)
+4. Use "/setflagpoler" (red flagpole) and "/setflagpoleb" (blue flagpole) to set the flagpole's position to your current position. These commands can be executed at any time if no game is running, but it may take a few seconds, until the "old" flag pole disappears.
+
+## Starting a match
+To start a match use the "/startgame" command (it can be executed by any user), it's optional parameters are:
+/startgame <pick mode> <number of flags to capture>
+Pick mode:
+- Either "autobalance" (default) or "choose"
+- autobalance will automatically create two balanced teams based on the level each player has
+- choose allows each player to choose his team or spectate for this match using "/join [red|blue|spectator]"
+The match will automatically start if all players are near their own flagpole. Enemy flags will be picked up by walking over them, own flags that are not carried by an enemy get resetted the same way. On death, a carried flag is dropped.
