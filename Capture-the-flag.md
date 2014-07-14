@@ -1,12 +1,9 @@
 Ever wanted to play pvp in Cube World another way than just simple pvp? Ever wanted to have a little more strategy?
 In this case, you're right here!
 
-## Some impressions
+![Red flag](https://dl.dropboxusercontent.com/u/79973663/cuwo%20Scripts/capture_the_flag/Red%20Flag.png "The red flag")
 
-### Screenshots
-(Coming soon)
-
-### Video
+## Video
 (Coming soon)
 
 ## How to start
