@@ -17,7 +17,7 @@ In this case, you're right here!
 ## Setting up a map
 1. Join the cuwo server
 2. Find a cool location for your map
-3. Log in as administrator using "/login <password>" (by default the password is "PASSWORDREPLACEME", you can edit in in cuwo's base.py)
+3. Log in as administrator using "/login <password>" (by default the password is "PASSWORDREPLACEME", you can edit it in cuwo's base.py)
 4. Use "/setflagpoler" (red flagpole) and "/setflagpoleb" (blue flagpole) to set the flagpole's position to your current position. These commands can be executed at any time if no game is running, but it may take a few seconds, until the "old" flag pole disappears.
 
 ## Starting a match
