@@ -4,7 +4,8 @@ In this case, you're right here!
 ![Red flag](https://dl.dropboxusercontent.com/u/79973663/cuwo%20Scripts/capture_the_flag/Red%20Flag.png "The red flag")
 
 ## Video
-(Coming soon)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=O0ov16gTxbc" target="_blank"><img src="http://img.youtube.com/vi/O0ov16gTxbc/0.jpg" 
+alt="Watch our video now" width="480" height="360" border="10" /></a>
 
 ## How to start
 1. Download and install [cuwo](http://cuwo.org/#about) (Windows binaries will work fine)
