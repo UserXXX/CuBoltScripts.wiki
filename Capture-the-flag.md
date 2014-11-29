@@ -29,6 +29,8 @@ Pick mode:
 - autobalance will automatically create two balanced teams based on the level each player has
 - choose allows each player to choose his team or spectate for this match using "/join [red|blue|spectator]"
 The match will automatically start if all players are near their own flagpole. Enemy flags will be picked up by walking over them, own flags that are not carried by an enemy get resetted the same way. On death, a carried flag is dropped.
+However, the flag may randomly drop if the player uses skills such as teleport or if they are running to fast.
+The winners would equally receive a randomly generated award which is specific to the player's class and xp.
 
 ## Cancelling a match
 To cancel a running match you can use the "/abortgame" command. It is admin only.
