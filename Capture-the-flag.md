@@ -7,7 +7,7 @@ In this case, you're right here!
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=O0ov16gTxbc" target="_blank"><img src="http://img.youtube.com/vi/O0ov16gTxbc/0.jpg" 
 alt="Watch our video now" width="480" height="360" border="10" /></a>
 
-## How to start
+## Installation
 1. Download and install [cuwo](http://cuwo.org/#about) (Windows binaries will work fine)
 2. Download and install [CuBolt](https://github.com/UserXXX/CuBolt)
 3. Download [the stable CTF version](https://dl.dropboxusercontent.com/u/79973663/cuwo%20Scripts/capture_the_flag/capture_the_flag.zip) and [the advanced pvp] (https://dl-web.dropbox.com/get/advanced_pvp.py? _subject_uid=134765697&w=AAC7wIaH2Ht7dt0zQCHqppbOH9Xe4TyHdBDeCrqUJukwbA&dl=1) (recommanded)
