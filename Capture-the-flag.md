@@ -11,8 +11,8 @@ alt="Watch our video now" width="480" height="360" border="10" /></a>
 1. Download and install [cuwo](http://cuwo.org/#about) (Windows binaries will work fine)
 2. Download and install [CuBolt](https://github.com/UserXXX/CuBolt)
 3. Download [the stable CTF version](https://dl.dropboxusercontent.com/u/79973663/cuwo%20Scripts/capture_the_flag/capture_the_flag.zip) and (optionally) [the advanced pvp script] (https://dl-web.dropbox.com/get/advanced_pvp.py? _subject_uid=134765697&w=AAC7wIaH2Ht7dt0zQCHqppbOH9Xe4TyHdBDeCrqUJukwbA&dl=1) (recommended)
-4. Extract the file and copy the "capture_the_flag" and the "advanced_pvp" folder to cuwo's scripts directory
-5. Add "capture_the_flag" and the "advanced_pvp" to scripts in cuwo's base.py file, make sure to add it after "cubolt"
+4. Extract the file and copy the "capture_the_flag" folder and the "advanced_pvp.py" file to cuwo's scripts directory
+5. Add "capture_the_flag" and "advanced_pvp" to scripts in cuwo's base.py file, make sure to add it after "cubolt"
 6. Run cuwo and set up a map (see next paragraph)
 
 ## Setting up a map
