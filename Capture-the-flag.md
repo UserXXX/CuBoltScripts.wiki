@@ -10,10 +10,11 @@ alt="Watch our video now" width="480" height="360" border="10" /></a>
 ## Installation
 1. Download and install [cuwo](http://cuwo.org/#about) (Windows binaries will work fine)
 2. Download and install [CuBolt](https://github.com/UserXXX/CuBolt)
-3. Download [the stable CTF version](https://dl.dropboxusercontent.com/u/79973663/cuwo%20Scripts/capture_the_flag/capture_the_flag.zip) and (optionally) the advanced pvp script (recommended)
+3. Download [the stable CTF version](https://dl.dropboxusercontent.com/u/79973663/cuwo%20Scripts/capture_the_flag/capture_the_flag.zip)
 4. Extract the file and copy the "capture_the_flag" folder and the "advanced_pvp.py" file to cuwo's scripts directory
 5. Add "capture_the_flag" and "advanced_pvp" to scripts in cuwo's base.py file, make sure to add it after "cubolt"
 6. Run cuwo and set up a map (see next paragraph)
+7. Configure the config file to your likings (see bottom of the page)
 
 ## Setting up a map
 1. Join the cuwo server
@@ -31,21 +32,11 @@ Pick mode:
 
 ## Game mechanics
 A match will automatically start if all players are near their teams flagpole. Enemy flags will be picked up by walking over them, own flags that are not carried by an enemy get resetted the same way. On death, a carried flag is dropped.
-By default there is a speed cap for players, causing the flag to drop if the player who is carrying it uses skills such as teleport or moves too fast (this can be disabled by using the "/speedcap off" command (in the stable version only, if you are running from Git-source see the "Config file" paragraph)).
+By default there is a speed cap for players, causing the flag to drop if the player who is carrying it uses skills such as teleport or moves too fast (this can be disabled in the config file (see next paragraph)).
 All members of the winning team receive a randomly generated award which is specific to the player's class and level.
 
 ## Cancelling a match
 To cancel a running match you can use the "/abortgame" command. It is admin only.
 
-## Config file (only if you are running from Git-source)
-The config file manages most settings for the game. It loads at start and can be reloaded on the fly by using "/reloadconfig" (admin only) if no match is currently running. The file will be created when the server starts the first time after the script has been installed.
-### Entries
-- looting_enabled (True/False): Whether loot for the winning team is enabled.
-- xp_on_kill (True/False): Whether a player gains XP for killing an enemy player.
-- xp_on_win (True/False): Whether XP is gained for winning a match.
-- speed_cap (True/False): Whether the speed cap is enabled.
-- hostile_between_matches (True/False): Whether players are in hostile mode between matches.
-- hostility_between_matches (0/1/2): The way players are displayed between matches (only used if hostile_between_matches is set to True).
-    - 0: Players are displayed normal (as friendly players) and also appear on the map
-    - 1: Players are displayed as hostile entities
-    - 2: Players are displayed as friendly entities
+## Config file
+The config file manages most settings for the game. It loads at start and can be reloaded on the fly by using "/reloadconfig" (admin only) if no match is currently running. The file will be created when the server starts the first time after the script has been installed. It can be found at <cuwo dir>\config\capture_the_flag.py, you can edit it with any text editor you like. Everything you need to know is given in the comments (started by #) within the file.
