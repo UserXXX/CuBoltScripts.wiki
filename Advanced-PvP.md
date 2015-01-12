@@ -2,17 +2,21 @@ The "advanced_pvp" script is an extended version of cuwo's default pvp script an
 
 ## Features
 All features can be enabled/disabled/modified on the fly while the server is running using commands.
-- Switching pvp on and off
-- Setting the way players are displayed when pvp is enabled (still players, friendly entities, hostile entities)
+- Setting the way players are displayed, this also determines whether pvp is enabled (still players, friendly entities, hostile entities, damagable players)
 - Gaining XP on kill
 - Kill notifications
 
 ## Commands
-### /pvp
-Displays whether pvp is enabled.
+### /relationmode
+Displays the current relation mode.
 
-### /enablepvp, /disablepvp
-Enables or disables pvp, admin only.
+### /setrelationmode {mode}
+Sets the way (mode) players are displayed. Possible values for 'mode' are:
+- friendly_player: The default Cube World setting
+- friendly: The default Cube World setting, except that players are not shown on the map.
+- hostile_player: Shows players on the map and displays them as normal but it is possible to damage each other.
+- hostile: Displays players as hostile entities, they are not shown on the map.
+- neutral: Same as friendly except that it is possible to damage each other.
 
 ### /togglepvp
 Toggles pvp, admin only.
@@ -34,10 +38,3 @@ Enables or disables XP gaining on kill, admin only.
 
 ### /togglegainxp
 Toggles whether XP is gained on kill, admin only.
-
-### /pvpdisplaymode
-Displays the current mode players are displayed in if pvp is enabled.
-
-### /setpvpdisplaymode {mode}
-Sets the display mode when pvp is active. mode can be one of these: friendlyplayer, friendly, hostile
-This command can be executed by admins only.
