@@ -11,8 +11,8 @@ alt="Watch our video now" width="480" height="360" border="10" /></a>
 1. Download and install [cuwo](http://cuwo.org/#about) (Windows binaries will work fine)
 2. Download and install [CuBolt](https://github.com/UserXXX/CuBolt)
 3. Download [the stable CTF version](https://dl.dropboxusercontent.com/u/79973663/cuwo%20Scripts/capture_the_flag/capture_the_flag.zip)
-4. Extract the file and copy the "capture_the_flag" folder and the "advanced_pvp.py" file to cuwo's scripts directory
-5. Add "capture_the_flag" and "advanced_pvp" to scripts in cuwo's base.py file, make sure to add it after "cubolt"
+4. Extract the file and copy the "capture_the_flag" folder to cuwo's scripts directory
+5. Add "capture_the_flag" to scripts in cuwo's base.py file, make sure to add it after "cubolt"
 6. Run cuwo and set up a map (see next paragraph)
 7. Configure the config file to your likings (see bottom of the page)
 
@@ -31,7 +31,7 @@ Pick mode:
 - choose allows each player to choose his team or spectate for this match using "/join [red|blue|spectator]"
 
 ## Game mechanics
-A match will automatically start if all players are near their teams flagpole. Enemy flags will be picked up by walking over them, own flags that are not carried by an enemy get resetted the same way. On death, a carried flag is dropped.
+After a ten seconds countdown all players will get teleported to their flag poles. Enemy flags can be picked up by walking over them, own flags that are not carried by an enemy get resetted the same way. On death, a carried flag is dropped.
 By default there is a speed cap for players, causing the flag to drop if the player who is carrying it uses skills such as teleport or moves too fast (this can be disabled in the config file (see next paragraph)).
 All members of the winning team receive a randomly generated award which is specific to the player's class and level.
 
